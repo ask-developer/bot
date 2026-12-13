@@ -1,6 +1,6 @@
 #!/bin/bash
 # ============================================================
-#  Ask DEV VPS — Installer
+#  TigerCloud VPS — Installer
 #  Sets up LXD/LXC, Python deps, systemd service for bot.py
 # ============================================================
 
@@ -36,7 +36,7 @@ ascii_banner() {
     rainbow_line '| _ \ (_) || |   | |__ >  < (__  | _|| |) | |  | |  | | (_) | .` |'
     rainbow_line '|___/\___/ |_|   |____/_/\_\___| |___|___/___| |_| |___\___/|_|\_|'
     echo ""
-    rainbow_line '                    ~ Ask DEV ~'
+    rainbow_line '                    ~ TigerCloud ~'
     echo ""
 }
 
@@ -46,7 +46,7 @@ banner() {
     echo -e "${WHT}  ─────────────────────────────────────────────────────────────${NC}"
     echo -e "  ${CYN}Fully Automated LXC/LXD VPS Discord Bot Installer${NC}"
     echo -e "  ${CYN}Ubuntu & Debian supported | Fast setup${NC}"
-    echo -e "  ${MAG}Ask DEV${NC}  |  ${BLU}github.com/ask-developer/bot${NC}"
+    echo -e "  ${MAG}TigerCloud${NC}  |  ${BLU}github.com/ask-developer/bot${NC}"
     echo -e "${WHT}  ─────────────────────────────────────────────────────────────${NC}\n"
 }
 
@@ -134,7 +134,7 @@ deploy_bot() {
 
     # Direct GitHub/curl execution has no adjacent bot.py, so fetch it.
     if [ ! -f "$BOT_SOURCE" ]; then
-        step "bot.py not found locally; downloading from Ask DEV GitHub..."
+        step "bot.py not found locally; downloading from TigerCloud GitHub..."
         BOT_SOURCE="$(mktemp)"
         BOT_URL="https://raw.githubusercontent.com/ask-developer/bot/main/bot.py"
         if command -v curl >/dev/null 2>&1; then
@@ -199,7 +199,7 @@ RestartSec=5
 Environment=PYTHONUNBUFFERED=1
 Environment=DISCORD_TOKEN=${DISCORD_TOKEN}
 Environment=MAIN_ADMIN_ID=${MAIN_ADMIN_ID}
-Environment=BOT_NAME=Ask DEV
+Environment=BOT_NAME=TigerCloud
 
 [Install]
 WantedBy=multi-user.target

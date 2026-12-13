@@ -48,7 +48,7 @@ MAIN_ADMIN_ID = int(MAIN_ADMIN_IDS_ENV[0])  # kept for backward-compat display p
 VPS_USER_ROLE_ID = int(os.getenv('VPS_USER_ROLE_ID', '1210291131301101618'))
 DEFAULT_STORAGE_POOL = os.getenv('DEFAULT_STORAGE_POOL', 'default')
 BOT_VERSION = os.getenv('BOT_VERSION', '9.0-PRO')
-BOT_DEVELOPER = os.getenv('BOT_DEVELOPER', 'Ask DEV')
+BOT_DEVELOPER = os.getenv('BOT_DEVELOPER', 'TigerCloud')
 
 # OS Options for VPS Creation and Reinstall
 OS_OPTIONS = [
@@ -442,9 +442,9 @@ def create_embed(title, description="", color=0x1a1a1a):
         description=truncate_text(description, 4096),
         color=color
     )
-    embed.set_thumbnail(url="https://cdn.discordapp.com/attachments/1544963102586576997/1545073140772769904/e7e4a1b6901165e9f6b420322dd7ec39.jpg?ex=6ac6fb3e&is=6ac5a9be&hm=255bcdbe4ab4b3bc2bb3bf195c8db65fc6e0ba1baa7386f9be1a42faf3c4b717")
+    embed.set_thumbnail(url="https://cdn.discordapp.com/avatars/1576828336229982248/7b0a32185e67096025bfda90e4df1804.png?size=1024")
     embed.set_footer(text=f"{BOT_NAME} VPS Manager v{BOT_VERSION} • {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
-                     icon_url="https://cdn.discordapp.com/attachments/1544963102586576997/1545073140772769904/e7e4a1b6901165e9f6b420322dd7ec39.jpg?ex=6ac6fb3e&is=6ac5a9be&hm=255bcdbe4ab4b3bc2bb3bf195c8db65fc6e0ba1baa7386f9be1a42faf3c4b717")
+                     icon_url="https://cdn.discordapp.com/avatars/1576828336229982248/7b0a32185e67096025bfda90e4df1804.png?size=1024")
     return embed
 
 def add_field(embed, name, value, inline=False):
